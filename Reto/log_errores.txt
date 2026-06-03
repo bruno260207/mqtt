@@ -1,0 +1,344 @@
+[2026-06-03 10:16:34.555164]
+Tópico: unmsm/callao/camara/camara_02/telemetria
+Datos recibidos: {"sensor_id": 505, "timestamp": 1780499839.8797457, "valor": "CORRUPTO", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:16:36.847412]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499796.6738803, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:16:40.666029]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499845.9261034, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:16:41.208787]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499801.020054, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:16:45.067557]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499850.3190815, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:16:47.253855]
+Tópico: unmsm/callao/camara/camara_02/telemetria
+Datos recibidos: {'sensor_id': 404, 'valor': mal_formado
+Error: Formato JSON inválido
+--------------------------------------------------
+[2026-06-03 10:16:47.466119]
+Tópico: unmsm/callao/camara/camara_01/telemetria
+Datos recibidos: {"sensor_id": 100, "timestamp": 1780499852.8640854, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:16:47.759539]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499807.563128, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:16:50.748896]
+Tópico: unmsm/callao/camara/camara_02/telemetria
+Datos recibidos: {"sensor_id": 101, "timestamp": 1780499856.3004358, "valor": "CORRUPTO", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:16:51.853883]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499857.1429558, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:16:56.634306]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499816.4006336, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:16:58.978640]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499818.6333086, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:00.093331]
+Tópico: unmsm/callao/camara/camara_02/telemetria
+Datos recibidos: {"sensor_id": 505, "timestamp": 1780499865.4358692, "valor": "CORRUPTO", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:00.575072]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499865.8640316, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:02.831469]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499868.045298, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:10.059661]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499829.8620317, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:12.239294]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499832.0647745, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:13.137795]
+Tópico: unmsm/callao/camara/camara_02/telemetria
+Datos recibidos: {'sensor_id': 404, 'valor': mal_formado
+Error: Formato JSON inválido
+--------------------------------------------------
+[2026-06-03 10:17:13.139529]
+Tópico: unmsm/callao/camara/102/telemetria
+Datos recibidos: {"sensor_id": 102, "timestamp": 1780499838.885368, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:13.888422]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499879.1413724, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:16.127386]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499881.403145, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:17.278049]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499882.3551595, "valor": 5.13, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:17.422272]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499882.7090936, "valor": 6.57, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:19.616794]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499884.889698, "valor": -0.57, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:19.649444]
+Tópico: unmsm/callao/camara/camara_01/telemetria
+Datos recibidos: {"sensor_id": 100, "timestamp": 1780499885.2194135, "valor": "CORRUPTO", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:19.779701]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499885.0667431, "valor": -0.58, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:20.951678]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499840.762532, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:21.959703]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499887.2461364, "valor": 2.68, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:22.151385]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499887.423798, "valor": 6.14, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:24.463238]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499889.6274207, "valor": 5.01, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:24.851044]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499890.1390777, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:26.521598]
+Tópico: unmsm/callao/camara/camara_02/telemetria
+Datos recibidos: {"sensor_id": 505, "timestamp": 1780499891.3423948, "valor": "CORRUPTO", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:26.523530]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499890.1137197, "valor": -0.08, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:27.730217]
+Tópico: unmsm/callao/camara/2/telemetria
+Datos recibidos: {"sensor_id": 2, "timestamp": 1780499847.5485227, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:28.776185]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499894.0560074, "valor": 2.4, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:28.957241]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499894.2454894, "valor": 2.24, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:29.562609]
+Tópico: unmsm/callao/camara/102/telemetria
+Datos recibidos: {"sensor_id": 102, "timestamp": 1780499855.3677533, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:31.163862]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499896.4261315, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:31.341713]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499896.6032376, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 2 validation errors for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:31.462647]
+Tópico: unmsm/callao/camara/1/telemetria
+Datos recibidos: {"sensor_id": 1, "timestamp": 1780499896.7431536, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+--------------------------------------------------
+[2026-06-03 10:17:32.940186]
+Tópico: unmsm/callao/camara/camara_01/telemetria
+Datos recibidos: {"sensor_id": 100, "timestamp": 1780499898.4605384, "valor": 150.0, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal
+--------------------------------------------------
+[2026-06-03 10:17:33.509517]
+Tópico: unmsm/callao/camara/CAM-01/telemetria
+Datos recibidos: {"sensor_id": "CAM-01", "timestamp": 1780499898.7842681, "valor": 6.53, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
+[2026-06-03 10:17:33.725727]
+Tópico: unmsm/callao/camara/CAM-02/telemetria
+Datos recibidos: {"sensor_id": "CAM-02", "timestamp": 1780499898.9818583, "valor": 5.22, "unidad": "Celsius"}
+Error: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing
+--------------------------------------------------
