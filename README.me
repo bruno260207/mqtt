@@ -1,0 +1,26 @@
+## Cuestionario de Evaluación 
+
+### 1. ¿Por qué no es viable utilizar una arquitectura síncrona HTTP REST para interconectar 10,000 sensores industriales que reportan datos cada 500 ms? Justifique su respuesta basándose en hilos de ejecución de servidor y sobrecarga de paquetes.
+
+* **Saturación en el Servidor:** Un total de 10,000 sensores transmitiendo cada 500 ms genera una tasa de **20,000 peticiones por segundo (RPS)**. Bajo el modelo HTTP tradicional, ningún servidor backend puede gestionar tal volumen de hilos de ejecución concurrentes sin colapsar por consumo de memoria RAM y penalización por conmutación de contexto (*context switching*). Además, abrir y cerrar conexiones a esa velocidad agota rápidamente los puertos efímeros del sistema operativo (*TCP starvation*).
+* **Sobrecarga de Red (Overhead):** Una cabecera de petición HTTP REST estándar pesa un mínimo de 500 bytes para transportar un dato útil de apenas 20 bytes (eficiencia de transmisión menor al 4%). A 20,000 RPS, esto se traduce en un tráfico continuo de **~83 Mbps** de ancho de banda consumido casi en su totalidad por texto basura de cabeceras, lo que colapsaría los routers de la planta. Con MQTT y su cabecera fija de 2 bytes, el tráfico se reduce drásticamente a menos de **3.5 Mbps**.
+
+---
+
+### 2. Explique en qué escenarios de desarrollo de software es imperativo utilizar el nivel QoS 2 en lugar de QoS 0.
+
+El uso del nivel **QoS 2 (Exactamente una vez)** es mandatorio en escenarios donde **la pérdida de un mensaje es grave, pero la duplicación del mismo es catastrófica** para la lógica del negocio o la seguridad física:
+
+1. **Transacciones Financieras y Peajes:** En sistemas de cobro automatizado donde un mensaje duplicado por inestabilidad de la red física (como `{"debito": 50.00}`) generaría un cobro doble injustificado al usuario.
+2. **Actuadores y Control de Procesos:** En comandos enviados a maquinaria industrial donde la duplicación de una orden relativa (por ejemplo, `"avanzar faja de producción un paso"` o `"abrir válvula hidráulica 5 cm"`) causaría desalineaciones, sobrepresión o accidentes en la planta.
+3. **Alertas Críticas de Seguridad (Sistemas SCADA):** En el disparo de protocolos de parada de emergencia o registros de auditoría donde cada evento debe registrarse con precisión cronológica exacta y sin duplicados en la base de datos distribuida.
+
+---
+
+### 3. El uso ineficiente de protocolos de red aumenta el procesamiento en centros de datos, incrementando la huella de carbono. ¿Cómo contribuye el diseño de protocolos eficientes como MQTT a la sostenibilidad tecnológica de las regiones rurales del Perú?
+
+Como futuros profesionales de la UNMSM, la optimización del software es un compromiso directo con la sociedad y el medio ambiente:
+
+* **Computación Verde (Green Computing):** Al reducir drásticamente el peso de las cabeceras de red, los servidores de los centros de datos disminuyen su carga de procesamiento y uso de CPU. Esto se traduce en un menor consumo de energía eléctrica y una menor necesidad de sistemas de refrigeración de alta potencia, mitigando la huella de carbono global.
+* **Viabilidad Económica y Tecnológica Rural:** En las zonas rurales de la sierra y selva del Perú, la conectividad (satelital o 3G/4G) es sumamente costosa y se tarifa por megabyte transferido. El diseño ligero de MQTT minimiza el consumo de datos, haciendo económicamente viables los proyectos de impacto social como los sistemas de alerta temprana (SMAT).
+* **Sostenibilidad de los Dispositivos:** Minimizar el tráfico de red reduce el tiempo de transmisión de las antenas de los microcontroladores, permitiendo que un sensor en campo opere de forma autónoma con una sola batería por un periodo de hasta 5 o 10 años. Esto disminuye radicalmente la contaminación por desechos químicos de baterías desechadas y reduce los costos logísticos de mantenimiento en geografías de difícil acceso.
